@@ -1,0 +1,313 @@
+The tool was successfully programmed.
+TIP Short Report          Report Date: 02:28:41 - 16 Jul 2026
+
+Master Serial Number: 11822245
+Run Number: 1
+Region: MEAP
+Baud Rate to Master: 19200
+OTK Memory Size: 512 MB
+Action: Save Configuration and Program Tool
+Configuration Tool Size: 4.75"
+Configuration Name: C23H5_RUN1_GT4G-AOA
+TIP Local Version: Build 2402
+Cadence Version: 7.9.10917.1
+Cadence Server: localhost\BHIDE     Database Name: ulssdb
+Service Level: BSL = 0  ESL = 32787  (Start DIN = 9836100  Stop DIN = 9836399)
+
+=======================================================================
+Resistivity Selections
+-----------------------------------------------------------------------
+
+RESIS1: 2 Mhz,  LS PH
+RESIS2: 400 Khz,LS AT
+RESIS3: 2 Mhz,  LS AT
+RESIS4: 400 Khz,LS PH
+
+=======================================================================
+Pulser Selection:  BCPM1
+-----------------------------------------------------------------------
+
+=======================================================================
+Pulse Width Data
+-----------------------------------------------------------------------
+
+Rate#   Combi (Secs)    Default   
+
+1       0.80            No        
+2       0.50            No        
+3       0.36            Yes       
+4       0.24            No        
+=======================================================================
+Pulser Settings
+-----------------------------------------------------------------------
+
+Initial Valve-Off: 40 sec
+=======================================================================
+Mode Threshold Data
+-----------------------------------------------------------------------
+
+Inclination (deg)   Rotation (RPM)   Severity Level   VSS Delay (secs)   
+
+3.00                15.00            7                899                
+=======================================================================
+Telemetry Sequence Data
+-----------------------------------------------------------------------
+
+Index   FID   DIN         Repeat   Loop   Group   Name                                                                       
+
+1       0     9836100     1        0      NRL     RAW                                                                        
+2       1     9836107     1        2      NRL     NR: RES1234_GRC_NBGC_PRA_INC                                               
+3       2     9836100     1        0      NRH     RAW                                                                        
+4       3     9836107     1        4      NRH     NR: RES1234_GRC_NBGC_PRA_INC                                               
+5       4     9836295     1        0      ROT     R: FAST_SURVEY_BEACON                                                      
+6       5     9836285     1        0      ROT     R: RES1234AzHL_GRC_NBGAz4_PRA_Beacon                                       
+7       6     9836262     1        6      ROT     R: ASS_GR12_NBG12_CBR_SSRPM                                                
+8       7     3000004002  1        0      DSS     SOD: Compensated MPR Data: 4-3/4", 6-3/4" & 8-1/4"                         
+9       8     3000004004  1        0      DSS     SOD: Oriented Gamma                                                        
+10      9     3000004006  1        255    DSS     SOD: Toolface Only                                                         
+11      10    9836250     4        0      ROT     R: PRAFo_ERR                                                               
+12      11    9836250     1        0      ROT     R: PRAFo_ERR                                                               
+13      12    9836250     4        12     ROT     R: PRAFo_ERR                                                               
+14      13    3000001000  1        255    NSS     Downlink Confirmation: Place Holder                                        
+15      14    3000002000  1        255    NSS     Diagnostics: Place Holder                                                  
+16      15    3000003000  1        255    NSS     Node Specific: Place Holder                                                
+17      16    9836101     *        *      NRL     RAW_PRAFo                                                                  
+18      17    9836105     *        *      NRL     NR: ASS_CBR                                                                
+19      18    9836101     *        *      NRH     RAW_PRAFo                                                                  
+20      19    9836105     *        *      NRH     NR: ASS_CBR                                                                
+21      20    9836283     *        *      ROT     R: RES1234AzHL_GRC_NBGC_PRA_Beacon                                         
+22      21    9836257     *        *      ROT     R: RES1234Az_GRAz4_NBGC_PRA                                                
+23      22    9836284     *        *      ROT     R: RES1234AzHL_GRC_NBGAz2_PRA_Beacon                                       
+24      23    9836250     *        *      VSS     R: PRAFo_ERR                                                               
+25      24    9836250     *        *      VSS     R: PRAFo_ERR                                                               
+26      25    9836250     *        *      VSS     R: PRAFo_ERR                                                               
+27      26    9836250     *        *      ROT     R: PRAFo_ERR                                                               
+28      27    9836250     *        *      ROT     R: PRAFo_ERR                                                               
+29      28    9836250     *        *      ROT     R: PRAFo_ERR                                                               
+30      29    3000004000  *        *      VSS     SOD: TesTrak 60point Pressure Curve                                        
+31      30    3000004000  *        *      VSS     SOD: TesTrak 60point Pressure Curve                                        
+32      31    3000004000  *        *      VSS     SOD: TesTrak 60point Pressure Curve                                        
+=======================================================================
+Service Levels
+-----------------------------------------------------------------------
+
+Service                         Exists    Telemeter   Record    
+
+OTK                             Yes       Yes         Yes       
+APR                             Yes       Yes         Yes       
+ATKGT                           Yes       Yes         Yes       
+NBG                             Yes       Yes         Yes       
+BCPM1                           Yes       No          Yes       
+=======================================================================
+Recorder File Data
+-----------------------------------------------------------------------
+
+Node   FileId         Name                     Buckets   Delay (Secs)   Update (Secs)   MemSize (Bits)   Fill (Bytes/Hr)   
+
+OTK    1B08FFFF       PgamCONFIGUREDGAMMA      2         20             5               51               4590.00           
+OTK    2509FF00       Herc_Mpr24RAW            1         21             5               515              46350.00          
+NBG    101BFFFF       NBGRAveragedGamma        4         44             10              67               3015.00           
+NBG    101DFF00       NBGAZGR                  255       60             10              563              25335.00          
+OTK    330DFF00       Herc_DirSSLIP            255       25             10              83               3735.00           
+OTK    330EFF00       Herc_VALID2              255       25             10              99               4455.00           
+ATKGT  3659FF00       ATK_HoldModeData         255       40             15              227              6810.00           
+OTK    1B10F0F1       PgamPRESSURE32           1         70             20              195              4387.50           
+OTK    1B2CFFFF       PGAM_AG2ChRawCounts      255       45             25              515              9270.00           
+NBG    1002FFFF       NBGRVibration            255       40             30              67               1005.00           
+NBG    100DFFFF       NBGRSSLIPRAW             255       41             30              83               1245.00           
+NBG    1061FF00       NBGAZTF                  255       59             30              211              3165.00           
+NBG    10CCFFFF       NBGRIncAzi               255       61             30              83               1245.00           
+APR    2450FFFF       AZR_RawData16Bin         255       12             30              4131             61965.00          
+APR    2491FF01       AZR_ARSLL2               255       61             30              43               645.00            
+OTK    330FFF00       Herc_VSSSTATE            255       47             30              27               405.00            
+ATKGT  365DFF00       ATK_INCDiagData          1         37             30              67               1005.00           
+ATKGT  3687FF00       ATK_TFData               255       25             30              51               765.00            
+ATKGT  368AFF00       ATKGT3_TF                255       56             30              91               1365.00           
+ATKGT  3695FF00       ATK_RibData              255       29             30              355              5325.00           
+ATKGT  3696FF00       ATK_MTIDATA              255       35             30              211              3165.00           
+BCPM1  7702FFFF       PdbSTATS                 255       41             30              67               1005.00           
+BCPM1  7710FFFF       PdbVOLT                  255       39             30              67               1005.00           
+BCPM1  7811FFFF       CbrAMPS                  255       37             30              35               525.00            
+BCPM1  7812FFFF       CbrTRIPSTATUS            255       37             30              19               285.00            
+BCPM1  7902FFFF       DlcTURBINE               255       38             30              51               765.00            
+OTK    1B52FFFF       PGAM_Diagnostic          255       40             60              171              1282.50           
+APR    2493FF01       AZR_ARSHL2               255       30             60              43               322.50            
+APR    24E1FFFF       AZR_TfDir                255       5              60              115              862.50            
+OTK    1B1BFFFF       PGAMFLOWOFFMODE          255       52             240             83               155.63            
+OTK    1B63FFFF       FOffMaxTempTimeAP        255       50             240             67               125.63            
+OTK    3307FF00       Herc_DirSD               3         24             240             115              215.63            
+
+Total Selected Files: 32
+Estimated Fill Time: 2738.63 Hrs
+
+
+Downlink Lockout Time: 60  seconds.
+Downlink Decoding Type: AC / Classic  .
+=======================================================================
+Selected Downlinks
+-----------------------------------------------------------------------
+
+CmdNo   Name                            Command                         DlckWord                        AdamWord                        DLCK_ID     DLKA_ID     
+
+0       ASS-GT - Steer Force            AT2FRCECmd                      ASU_STFORCED                    AT2FRCEA                        10MIBR28    todo        
+0       ASS-GT - Steer Force            AT2CNTLCmd                      ASU_SCONTROLD                   AT2CNTLA                        10MIBR28    todo        
+1       ASS-GT - Target Inclination     AT2TARGCmd                      ASU_TARGETINCD                  AT2TARGA                        11MIBR28    todo        
+1       ASS-GT - Target Inclination     AT2CNTLCmd                      ASU_GTCONTROLD                  AT2CNTLA                        11MIBR28    todo        
+2       ASS-GT - Walk Force             AT2WALKCmd                      ASU_WALKFORCED                  AT2WALKA                        12MIBR28    todo        
+2       ASS-GT - Walk Force             AT2CNTLCmd                      ASU_GTCONTROLD                  AT2CNTLA                        12MIBR28    todo        
+3       ASS-GT - Build Force            AT2BULDCmd                      ASU_BLDFORCED                   AT2BULDA                        13MIBR28    todo        
+3       ASS-GT - Build Force            AT2CNTLCmd                      ASU_GTCONTROLD                  AT2CNTLA                        13MIBR28    todo        
+31      ASSGT - GTF mode                HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    1ASSGT3     todo        
+31      ASSGT - GTF mode                ATKGT_TFModeCmd                 ATKTFMDD                        ATKTFMDA                        1ASSGT3     todo        
+31      ASS-GT - Advanced Inc hold mode HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    2MIBR28     todo        
+31      ASS-GT - Advanced Inc hold mode ATK_SetADVHoldModeCmd           ATK_CLSONOFFD                   ATK_CLSONOFFA                   2MIBR28     todo        
+4       ASS-GT - Steer Direction + SteerAT2VECTCmd                      ASU_STVECTORD                   AT2VECTA                        4MIBR28     todo        
+4       ASS-GT - Steer Direction + SteerAT2FRCECmd                      ASU_STFORCED                    AT2FRCEA                        4MIBR28     todo        
+4       ASS-GT - Steer Direction + SteerAT2CNTLCmd                      ASU_SCONTROLD                   AT2CNTLA                        4MIBR28     todo        
+31      ASS-GT - Control Method         HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    5MIBR28     todo        
+31      ASS-GT - Control Method         AT2CNTLCmd                      ASU_GTCONTROLD                  AT2CNTLA                        5MIBR28     todo        
+5       ASS-GT - Target Inclination + BuAT2TARGCmd                      ASU_TARGETINCD                  AT2TARGA                        6MIBR28     todo        
+5       ASS-GT - Target Inclination + BuAT2BULDCmd                      ASU_BLDFORCED                   AT2BULDA                        6MIBR28     todo        
+5       ASS-GT - Target Inclination + BuAT2CNTLCmd                      ASU_GTCONTROLD                  AT2CNTLA                        6MIBR28     todo        
+6       ASS-GT - Walk Force + Build ForcAT2WALKCmd                      ASU_WALKFORCED                  AT2WALKA                        7MIBR28     todo        
+6       ASS-GT - Walk Force + Build ForcAT2BULDCmd                      ASU_BLDFORCED                   AT2BULDA                        7MIBR28     todo        
+6       ASS-GT - Walk Force + Build ForcAT2CNTLCmd                      ASU_GTCONTROLD                  AT2CNTLA                        7MIBR28     todo        
+7       ASS-GT - Target Inclination + WaAT2TARGCmd                      ASU_TARGETINCD                  AT2TARGA                        8MIBR28     todo        
+7       ASS-GT - Target Inclination + WaAT2WALKCmd                      ASU_WALKFORCED                  AT2WALKA                        8MIBR28     todo        
+7       ASS-GT - Target Inclination + WaAT2CNTLCmd                      ASU_GTCONTROLD                  AT2CNTLA                        8MIBR28     todo        
+8       ASS-GT - Steer Direction        AT2VECTCmd                      ASU_STVECTORD                   AT2VECTA                        9MIBR28     todo        
+8       ASS-GT - Steer Direction        AT2CNTLCmd                      ASU_SCONTROLD                   AT2CNTLA                        9MIBR28     todo        
+31      OnTrak - Configured Gamma       HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    17MHDV16    todo        
+31      OnTrak - Configured Gamma       HPGConfigGamCmd                 HPG_CONFIGGAMD                  HPG_CONFIGGAMA                  17MHDV16    todo        
+31      OnTrak - Diagnostic Survey      HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    18MHDV16    todo        
+31      OnTrak - Diagnostic Survey      HMSpecificFIDCmd                HM_SPECIFICFIDD                 HM_SPECIFICFIDA                 18MHDV16    todo        
+9       OnTrak - Survey-on-Demand       HMSvyReplaceCmd                 HM_OLDFIDD                      HM_OLDFIDA                      19MHDV16    todo        
+9       OnTrak - Survey-on-Demand       HMSvyReplaceCmd                 HM_NEWFIDD                      HM_NEWFIDA                      19MHDV16    todo        
+9       OnTrak - Survey-on-Demand       HMSpecificFIDCmd                HM_SPECIFICFIDD                 HM_SPECIFICFIDA                 19MHDV16    todo        
+10      OnTrak - Directional Reset      OTKDIRProgrModeCmd              OTKDIRMODED                     OTKDIRMODEA                     1DIRMOD     todo        
+11      Total Gravity Field             DIR_TGFREFCmd                   DIRTGFD                         DIR_TGFREFA                     1DIRTGF     todo        
+12      OnTrak - Leak Off Test          HPGConfigFlowoffOSCmd           HPG_LOT                         HPG_LOT                         1LOT        todo        
+12      OnTrak - Leak Off Test          HPGConfigFlowoffDUCmd           HPG_LOT                         HPG_LOT                         1LOT        todo        
+13      OnTrak - Data Relay             OTK_RelayDataCmd                OTKRELAYNODED                   OTKRELAYNODEA                   1OTKDR      todo        
+13      OnTrak - Data Relay             OTK_RelayDataCmd                OTKRELAYACTIVD                  OTKRELAYACTIVA                  1OTKDR      todo        
+31      OnTrak - DSS mode               HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    1OTKDSS     todo        
+31      OnTrak - DSS mode               OTK_DSSModeCmd                  OTKDSSSTARTD                    OTKDSSSTARTA                    1OTKDSS     todo        
+31      OnTrak - Enable PG Battery      HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    20MHDV16    todo        
+31      OnTrak - Enable PG Battery      HPGBatLatchCmd                  HPG_BATLATCHD                   HPG_BATLATCHA                   20MHDV16    todo        
+14      OnTrak - Initial Valve-Off Time HMIniValeOffCmd                 HM_IniValveOffD                 HM_IniValveOffA                 21MHDV16    todo        
+15      OnTrak - Multiple Survey ReplaceHMGrpReplaceCmd                 HM_GRPOLDFIDD                   HM_GRPOLDFIDA                   22MHDV16    todo        
+15      OnTrak - Multiple Survey ReplaceHMGrpReplaceCmd                 HM_GRPNEWFIDD                   HM_GRPNEWFIDA                   22MHDV16    todo        
+15      OnTrak - Multiple Survey ReplaceHMGrpReplaceCmd                 HM_GRPNOSFIDD                   HM_GRPNOSFIDA                   22MHDV16    todo        
+31      OnTrak - Reset All Surveys      HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    23MHDV16    todo        
+31      OnTrak - Reset All Surveys      HMResetFIDCmd                   HM_RESETFIDD                    HM_RESETFIDA                    23MHDV16    todo        
+31      OnTrak - Rotating Survey Group  HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    24MHDV16    todo        
+31      OnTrak - Rotating Survey Group  HMRotStartGrpCmd                HM_ROTSTARTGRPD                 HM_ROTSTARTGRPA                 24MHDV16    todo        
+16      OnTrak - Single Survey ReplacemeHMSvyReplaceCmd                 HM_OLDFIDD                      HM_OLDFIDA                      25MHDV16    todo        
+16      OnTrak - Single Survey ReplacemeHMSvyReplaceCmd                 HM_NEWFIDD                      HM_NEWFIDA                      25MHDV16    todo        
+31      BCPM - Data Rate Index          HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    12MHDV16    todo        
+31      BCPM - Data Rate Index          HMDataRateCmd                   HM_DATARATED                    HM_DATARATEA                    12MHDV16    todo        
+17      BCPM - clean DLC memory         PUL_FID_INDEX_Cmd               PUL_REPEATSD                    PUL_REPEATSA                    1BCPM_DLK   todo        
+17      BCPM - clean DLC memory         PUL_FID_INDEX_Cmd               PUL_FIDINXD                     PUL_FIDINXA                     1BCPM_DLK   todo        
+17      BCPM - clean DLC memory         PUL_FID_INDEX_Cmd               PUL_FIDPRID                     PUL_FIDPRIA                     1BCPM_DLK   todo        
+17      BCPM - clean DLC memory         DLCMemCleanCmd                  DLKMEMCLEAND                    DLKMEMCLEANA                    1BCPM_DLK   todo        
+31      OnTrak - Suspend Telemetry Task HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    26MHDV16    todo        
+31      OnTrak - Suspend Telemetry Task HMSuspendMPTCmd                 HM_SuspendMPTD                  HM_SuspendMPTA                  26MHDV16    todo        
+31      NBGR - Configured Gamma         HMExtDlcCmd                     HM_EXTDLCIDD2                   HM_EXTDLCIDA                    19MIBR28    todo        
+31      NBGR - Configured Gamma         NBG_GAMMA_MODE_Cmd              NBGRMODED                       NBGRMODEA                       19MIBR28    todo        
+18      NBGR - Azi GR binning mode      NBGTFModeCmd                    NBGRTFMDD                       NBGRTFMDA                       1NBGRAZ     todo        
+=======================================================================
+Downlink Command Data
+-----------------------------------------------------------------------
+
+CmdNo   Seq   SeqTot   Elem   ElemTot   Node   Cmd   ReqLen   ResLen   Offset   VI_t      VI_n      VI_b      VO_t      VO_n      VO_b      Scale     Lo        Hi        Log_K3    VI_0      VI_1      
+
+31      1     1        1      2         F4     32    9        10       6        U         2         0         U         8         0         4.00      0.00      4.00      0.00      20        60        
+31      1     1        2      2         F4     32    9        10       5        U         5         0         U         8         0         32.00     0.00      32.00     0.00      20        60        
+0       1     2        1      1         C9     0C    8        10       5        U         2         0         U         8         0         4.00      0.00      4.00      0.00      20        60        
+0       2     2        1      1         C9     0F    11       10       5        U         5         0         F         32        23        32.00     0.00      1.00      0.00      20        61        
+1       1     2        1      1         C9     09    11       10       5        U         10        0         F         32        23        1001.00   0.00      180.00    0.00      20        61        
+1       2     2        1      1         C9     0C    8        10       5        D         0         0         U         8         0         256.00    0.00      0.00      1.00      20        60        
+2       1     2        1      1         C9     08    11       10       5        S         6         0         F         32        23        64.00     -1.00     1.00      0.00      20        61        
+2       2     2        1      1         C9     0C    8        10       5        D         0         0         U         8         0         256.00    0.00      0.00      1.00      20        60        
+3       1     2        1      1         C9     0A    11       10       5        U         5         0         F         32        23        32.00     0.00      1.00      0.00      20        61        
+3       2     2        1      1         C9     0C    8        10       5        D         0         0         U         8         0         256.00    0.00      0.00      1.00      20        60        
+4       1     3        1      1         C9     0C    8        10       5        U         2         0         U         8         0         4.00      0.00      4.00      0.00      20        60        
+4       2     3        1      1         C9     0F    11       10       5        U         5         0         F         32        23        32.00     0.00      1.00      0.00      20        61        
+4       3     3        1      1         C9     0E    11       10       5        U         8         0         F         32        23        241.00    0.00      360.00    0.00      20        61        
+5       1     3        1      1         C9     0A    11       10       5        U         5         0         F         32        23        32.00     0.00      1.00      0.00      20        61        
+5       2     3        1      1         C9     09    11       10       5        U         10        0         F         32        23        1001.00   0.00      180.00    0.00      20        61        
+5       3     3        1      1         C9     0C    8        10       5        D         0         0         U         8         0         256.00    0.00      0.00      1.00      20        60        
+6       1     3        1      1         C9     0A    11       10       5        U         5         0         F         32        23        32.00     0.00      1.00      0.00      20        61        
+6       2     3        1      1         C9     08    11       10       5        S         6         0         F         32        23        64.00     -1.00     1.00      0.00      20        61        
+6       3     3        1      1         C9     0C    8        10       5        D         0         0         U         8         0         256.00    0.00      0.00      1.00      20        60        
+7       1     3        1      1         C9     08    11       10       5        S         6         0         F         32        23        64.00     -1.00     1.00      0.00      20        61        
+7       2     3        1      1         C9     09    11       10       5        U         10        0         F         32        23        1001.00   0.00      180.00    0.00      20        61        
+7       3     3        1      1         C9     0C    8        10       5        D         0         0         U         8         0         256.00    0.00      0.00      1.00      20        60        
+8       1     2        1      1         C9     0C    8        10       5        U         2         0         U         8         0         4.00      0.00      4.00      0.00      20        60        
+8       2     2        1      1         C9     0E    11       10       5        U         8         0         F         32        23        241.00    0.00      360.00    0.00      20        61        
+9       1     2        1      2         F4     30    9        10       5        D         0         0         U         8         0         256.00    0.00      0.00      14.00     20        60        
+9       1     2        2      2         F4     30    9        10       6        U         5         0         U         8         0         32.00     0.00      32.00     0.00      20        60        
+9       2     2        1      1         F4     31    8        10       5        D         0         0         U         8         0         256.00    0.00      0.00      0.00      20        60        
+10      1     1        1      1         CC     F9    8        10       5        U         2         0         U         8         0         4.00      0.00      4.00      0.00      20        60        
+11      1     1        1      1         CC     63    11       10       5        U         14        0         F         32        23        16384.00  9.75      9.86      0.00      20        60        
+12      1     2        1      1         E4     72    8        10       5        U         8         0         U         8         0         256.00    0.00      255.00    0.00      20        60        
+12      2     2        1      1         E4     71    8        10       5        U         8         0         U         8         0         256.00    0.00      255.00    0.00      20        60        
+13      1     1        1      2         F4     52    9        10       6        U         1         0         U         8         0         2.00      0.00      2.00      0.00      20        60        
+13      1     1        2      2         F4     52    9        10       5        U         8         0         U         8         0         256.00    0.00      256.00    0.00      20        60        
+14      1     1        1      1         F4     16    8        10       5        U         7         0         U         8         0         128.00    0.00      128.00    0.00      20        60        
+15      1     1        1      3         F4     37    10       10       7        U         4         0         U         8         0         16.00     0.00      16.00     0.00      20        60        
+15      1     1        2      3         F4     37    10       10       6        U         5         0         U         8         0         32.00     0.00      32.00     0.00      20        60        
+15      1     1        3      3         F4     37    10       10       5        U         4         0         U         8         0         16.00     0.00      16.00     0.00      20        60        
+16      1     1        1      2         F4     30    9        10       6        U         5         0         U         8         0         32.00     0.00      32.00     0.00      20        60        
+16      1     1        2      2         F4     30    9        10       5        U         4         0         U         8         0         16.00     0.00      16.00     0.00      20        60        
+17      1     2        1      3         85     1F    10       10       7        D         0         0         U         8         0         256.00    0.00      0.00      0.00      20        60        
+17      1     2        2      3         85     1F    10       10       6        D         0         0         U         8         0         256.00    0.00      0.00      14.00     20        60        
+17      1     2        3      3         85     1F    10       10       5        D         0         0         U         8         0         256.00    0.00      0.00      3.00      20        60        
+17      2     2        1      1         86     EC    8        10       5        U         2         0         U         8         0         4.00      0.00      4.00      0.00      20        60        
+18      1     1        1      1         EF     C7    8        10       5        U         3         0         U         8         0         8.00      0.00      8.00      0.00      20        60        
+=======================================================================
+Downlink Sub-Table Data
+-----------------------------------------------------------------------
+
+Index   Node   Cmd   ReqLen   ResLen   Bits   Offset   
+
+0       C9     0C    8        10       2      5        
+2       F4     36    8        10       2      5        
+3       F4     39    8        10       2      5        
+4       F4     38    8        10       2      5        
+5       F4     31    8        10       2      5        
+6       E4     09    8        10       2      5        
+7       E4     0D    8        10       2      5        
+13      F4     3A    8        10       2      5        
+14      C9     5A    8        10       2      5        
+16      EF     18    8        10       2      5        
+20      C9     88    8        10       2      5        
+21      F4     3D    8        10       2      5        
+=======================================================================
+Auto-Trak Settings
+-----------------------------------------------------------------------
+
+Target Inc   Steer Mode   Steer Dir   Steer Force   Steer Algorithm   ToolFace Mode   CenterForce Mode   Target Azimuth   Azi Hold Algorithm   Build Force   Walk Force   Total Force   
+
+0.00         0            0.00        0.00          0                 0               0                  0.00             0                    0.00          0.00         0.00          
+=======================================================================
+Directional Settings
+-----------------------------------------------------------------------
+
+Survey Time (secs)   Gt in Gs   Dip Angle (deg)   Mag Field (Gauss)   Ref Gt Field (m/s2)   Eddy Curr Field (rad/Hz)   
+
+10                   0.99947    56.86868          0.53498             9.80145               0.03010                    
+
+
+Gamma Selection: Gamma 1
+=======================================================================
+Pressure/Gamma Settings
+-----------------------------------------------------------------------
+
+Hi Gamma Thresh (cps)   Low Gamma Thresh (cps)   Flow-Off Ext (secs)   Flow-Off Cycles   Flow-Off Thresh (PSI)   
+
+450.00                  1.00                     60                    3                 200.00                  
+=======================================================================
+End of Short Report
+-----------------------------------------------------------------------
+ 
